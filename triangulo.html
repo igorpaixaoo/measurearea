@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Medir triângulo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+        <div class="measure">
+            <h1>Triângulo</h1>
+            <img src="util/triangulo.png" width="300px">
+            <div class="campos">
+                <input type="text" id="triangulo-frente" placeholder="frente">
+                <input type="text" id="triangulo-lado1" placeholder="lado 1">
+                <input type="text" id="triangulo-lado2" placeholder="lado 2">
+            </div>
+            <div class="buttons">
+                <button id="btnCalcularTriangulo" onclick="clickTriangulo()">Calcular</button>
+                <a href="index.html"><button id="backButton">Voltar</button></a>
+            </div>
+            <div class="resultados-triangulo">
+                <p id="resultadoM2"></p>
+                <p id="resultadoHA"></p>
+                <p id="resultadoTRF"></p>
+            </div>
+
+        </div>
+    </div>
+</body>
+</html>
+
+<script>
+    const clickTriangulo = () =>{
+        var frente = document.getElementById('triangulo-frente')
+        var lado1 = document.getElementById('triangulo-lado1')
+        var lado2 = document.getElementById('triangulo-lado2')
+
+        //calculando perimetro
+        var p = (parseFloat(frente.value) + parseFloat(lado1.value) + parseFloat(lado2.value)) / 2
+        //formula de heron
+        var s = (p - frente.value) * (p - lado1.value) * (p - lado2.value)
+        var area = Math.sqrt(s*p)
+        var hectares = area / 10000
+        var tarefas = area / 4356
+
+        document.getElementById('resultadoM2').innerText = area.toFixed(2) + "m²"
+        document.getElementById('resultadoHA').innerText = hectares.toFixed(3) + "(ha)"
+        document.getElementById('resultadoTRF').innerText = tarefas.toFixed(3) + "(trf)"
+    }
+
+</script>
