@@ -1,6 +1,8 @@
 @import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
 
 *{
+    margin: 0;
+    padding: 0;
     font-family: "Montserrat", sans-serif;
 }
 
@@ -24,6 +26,10 @@
     font-size: 40pt;
 }
 
+.options{
+    margin-top: 20px;
+}
+
 button{
     margin: 5px;
     font-size: 12pt;
@@ -45,7 +51,7 @@ button:hover{
 
 .app{
     position: absolute;
-    top: 50%;
+    top: 45%;
     left: 50%;
     transform: translateX(-50%) translateY(-50%);
 
@@ -53,7 +59,7 @@ button:hover{
 
 .measure{
     display: flex;
-    flex-direction: column;
+    flex-direction: row;
     justify-self: center;
     align-items: center;
     justify-content: center;
@@ -76,6 +82,7 @@ button:hover{
     border: 1px solid #000000;
     transition: .5s cubic-bezier(0.075, 0.82, 0.165, 1);
     outline: none;
+
 }
 
 .campos input:hover{
@@ -89,7 +96,9 @@ button:hover{
 }
 
 .buttons{
-
+    margin-top: 10px;
+    display: flex;
+    flex-direction: row;
 }
 
 #backButton{
@@ -101,18 +110,38 @@ button:hover{
 
 .resultados-quadrado{
     position: absolute;
-    top: 40%;
-    left: 50%;
+    top: 55%;
+    left: 30%;
     transform: translateX(-50%) translateY(-50%);
-    font-size: 20pt;
+    font-size: 25pt;
     font-weight: 700;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
 .resultados-triangulo{
     position: absolute;
-    top: 50%;
-    left: 50%;
+    top: 65%;
+    left: 30%;
     transform: translateX(-50%) translateY(-50%);
-    font-size: 18pt;
+    font-size: 19pt;
     font-weight: 700;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+span{
+    position: absolute;
+    top: 95%;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+#h1-quadrado{
+    margin-left: 60px;
+}
+#h1-triangulo{
+    margin-left: 65px;
 }

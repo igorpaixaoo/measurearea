@@ -8,18 +8,19 @@
 </head>
 <body>
     <div class="app">
+        <h1 id="h1-quadrado">Quadrado</h1>
         <div class="measure">
-            <h1>Quadrado</h1>
+ 
             <img src="util/quadrado.png" width="300px">
             <div class="campos">
                 <input type="text" id="quadrado-frente" placeholder="frente">
                 <input type="text" id="quadrado-lado1" placeholder="lado 1">
                 <input type="text" id="quadrado-lado2" placeholder="lado 2">
                 <input type="text" id="quadrado-fundo" placeholder="fundo">
-            </div>    
-            <div class="buttons">
-                <button id="btnCalcularQuadrado" onclick="calcularQuadrado()">Calcular</button>
-                <a href="index.html"><button id="backButton">Voltar</button></a>
+                <div class="buttons">
+                    <button id="btnCalcularQuadrado" onclick="calcularQuadrado()">Calcular</button>
+                    <a href="index.html"><button id="backButton">Voltar</button></a>
+                </div>
             </div>
             <div class="resultados-quadrado">
                 <p id="resultadoM2"></p>
@@ -58,8 +59,8 @@
         var tarefas = area / 4356
 
         document.getElementById('resultadoM2').innerText = area.toFixed(2).replace(".", ",") + "m²"
-        document.getElementById('resultadoHA').innerText = hectares.toFixed(3).replace(".", ",") + "(ha)"
-        document.getElementById('resultadoTRF').innerText = tarefas.toFixed(3).replace(".", ",") + "(trf)"
+        document.getElementById('resultadoHA').innerText = hectares.toFixed(4).replace(".", ",") + "(ha)"
+        document.getElementById('resultadoTRF').innerText = tarefas.toFixed(4).replace(".", ",") + "(trf)"
         
 
  
