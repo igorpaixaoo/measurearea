@@ -34,14 +34,22 @@
 
 <script>
     const clickTriangulo = () =>{
-        var frente = document.getElementById('triangulo-frente')
-        var lado1 = document.getElementById('triangulo-lado1')
-        var lado2 = document.getElementById('triangulo-lado2')
+        var frenteStr = document.getElementById('triangulo-frente')
+        var lado1Str = document.getElementById('triangulo-lado1')
+        var lado2Str = document.getElementById('triangulo-lado2')
+        
+        var f = frenteStr.value
+        var l1 = lado1Str.value
+        var l2 = lado1Str.value          
+
+        var frente = parseFloat(f.replace(",", "."))
+        var lado1 = parseFloat(l1.replace(",", "."))
+        var lado2 = parseFloat(l2.replace(",", "."))
 
         //calculando perimetro
-        var p = (parseFloat(frente.value) + parseFloat(lado1.value) + parseFloat(lado2.value)) / 2
+        var p = (parseFloat(frente) + parseFloat(lado1) + parseFloat(lado2)) / 2
         //formula de heron
-        var s = (p - frente.value) * (p - lado1.value) * (p - lado2.value)
+        var s = (p - frente) * (p - lado1) * (p - lado2)
         var area = Math.sqrt(s*p)
         var hectares = area / 10000
         var tarefas = area / 4356
